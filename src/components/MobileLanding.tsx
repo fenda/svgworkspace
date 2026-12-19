@@ -6,7 +6,6 @@ import { buttonVariants } from "@/components/ui/button";
 import { openCookieSettings } from "@/lib/cookie-consent";
 import {
   GITHUB_URL,
-  HYPEBERRIES_TOOLS_URL,
   HYPEBERRIES_URL,
 } from "@/lib/constants";
 import { cn } from "@/lib/utils";
@@ -44,7 +43,7 @@ export function MobileLanding() {
 
           <div className="space-y-5">
             <div className="space-y-3">
-              <h1 className="text-4xl font-bold tracking-tight">SVG Workspace</h1>
+              <p role="heading" aria-level={1} className="text-4xl font-bold tracking-tight">SVG Workspace</p>
               <p className="text-base text-zinc-300">
                 Understand and optimize SVGs before you ship.
               </p>
@@ -86,12 +85,6 @@ export function MobileLanding() {
             >
               View on GitHub
             </a>
-            <a
-              href={HYPEBERRIES_TOOLS_URL}
-              className="text-zinc-300 transition-colors hover:text-zinc-100 focus-visible:rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400/70"
-            >
-              All Hypeberries tools
-            </a>
             <button
               type="button"
               onClick={() => void openCookieSettings()}
@@ -108,7 +101,7 @@ export function MobileLanding() {
             >
               Hypeberries
             </a>
-            <span className="text-zinc-500"> — small tools, built to be useful.</span>
+            <span className="text-zinc-400"> — small tools, built to be useful.</span>
           </p>
         </div>
       </div>

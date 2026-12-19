@@ -7,7 +7,6 @@ import { APP_VERSION, SHORT_COMMIT_SHA } from "@/lib/app-version";
 import { openCookieSettings } from "@/lib/cookie-consent";
 import {
   GITHUB_URL,
-  HYPEBERRIES_TOOLS_URL,
   HYPEBERRIES_URL,
 } from "@/lib/constants";
 
@@ -33,7 +32,7 @@ export function Footer() {
             >
               {APP_VERSION}
               {SHORT_COMMIT_SHA ? (
-                <span className="ml-2 text-zinc-500">{SHORT_COMMIT_SHA}</span>
+                <span className="ml-2 text-zinc-400">{SHORT_COMMIT_SHA}</span>
               ) : null}
             </p>
             <p className="text-xs text-zinc-400">
@@ -57,13 +56,6 @@ export function Footer() {
           >
             <GitHubIcon className="size-4" />
             GitHub
-          </a>
-          <span className="text-zinc-700">•</span>
-          <a
-            href={HYPEBERRIES_TOOLS_URL}
-            className="text-zinc-300 transition-colors hover:text-zinc-100 focus-visible:rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400/70"
-          >
-            All Hypeberries tools
           </a>
           <span className="text-zinc-700">•</span>
           <button
